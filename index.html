@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>생활 계산기 모음 | 연봉 실수령액·주휴수당·단가 비교·글자수·만 나이·랜덤 뽑기</title>
+<meta name="description" content="연봉·월급 실수령액과 시급·주휴수당(2026년 최저시급 10,320원), 100g당 단가·할인율 비교, 글자수·UTF-8 바이트 세기, 만 나이와 D-Day, 점심 메뉴·사다리 뽑기까지. 설치 없이 바로 쓰는 무료 생활 계산기 5종.">
+<meta name="keywords" content="실수령액 계산기, 연봉 실수령액, 2026 최저시급, 주휴수당 계산기, 4대보험 계산, 단가 비교, 100g당 가격, 할인율 계산기, 글자수 세기, 바이트 계산, 자소서 글자수, 만 나이 계산기, 디데이 계산기, 점심 메뉴 추첨, 사다리 타기">
+<meta name="author" content="생활 도구함">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://dkar5152-spec.github.io/life-tools/">
+<meta name="theme-color" content="#4338ca" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="생활 도구함">
+<meta property="og:title" content="생활 계산기 모음 · 실수령액부터 사다리 뽑기까지 한 페이지">
+<meta property="og:description" content="연봉 실수령액·주휴수당, 단가 비교, 글자수 세기, 만 나이·D-Day, 메뉴·사다리 뽑기. 설치 없이 바로 쓰는 무료 도구 5종.">
+<meta property="og:url" content="https://dkar5152-spec.github.io/life-tools/">
+<meta property="og:image" content="https://dkar5152-spec.github.io/life-tools/assets/og-image.png">
+<meta property="og:image:secure_url" content="https://dkar5152-spec.github.io/life-tools/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="생활 계산기 모음 — 실수령액, 단가 비교, 글자수, 만 나이, 랜덤 뽑기를 한 페이지에 담은 무료 도구">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="생활 계산기 모음 · 실수령액부터 사다리 뽑기까지">
+<meta name="twitter:description" content="연봉 실수령액·주휴수당, 100g당 단가 비교, 글자수·바이트, 만 나이·D-Day, 메뉴·사다리 뽑기. 무료·설치 없음.">
+<meta name="twitter:image" content="https://dkar5152-spec.github.io/life-tools/assets/og-image.png">
+<meta name="twitter:image:alt" content="생활 계산기 모음 공유 카드">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234f46e5'/><g fill='%23ffffff'><rect x='20' y='20' width='24' height='24' rx='6'/><rect x='56' y='20' width='24' height='24' rx='6'/><rect x='20' y='56' width='24' height='24' rx='6'/><rect x='56' y='56' width='24' height='24' rx='6'/></g></svg>">
+<link rel="apple-touch-icon" href="assets/og-image.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "생활 계산기 모음 (생활 도구함)",
+  "url": "https://dkar5152-spec.github.io/life-tools/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "browserRequirements": "JavaScript를 지원하는 최신 브라우저",
+  "description": "연봉·월급 실수령액과 시급·주휴수당(2026년 4대보험 요율·최저시급 반영), 100g·100ml당 단가와 할인율 비교, 글자수·UTF-8 바이트 세기, 만 나이·D-Day 계산, 점심 메뉴·이름·사다리 뽑기를 한 페이지에서 쓸 수 있는 무료 웹 유틸리티입니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "연봉·월급 실수령액 계산기(2026년 4대보험 요율, 근로소득세 간이 계산)",
+    "시급·주휴수당 계산기(2026년 최저임금 10,320원 대비 확인)",
+    "가성비 단가 비교기(100g·100ml·1개당 단가, 최저가 순위)",
+    "할인율·판매가 계산기(중복 할인 포함)",
+    "글자수·바이트 세기(공백 포함/제외, UTF-8·EUC-KR, 글자수 제한 진행률)",
+    "만 나이·D-Day 날짜 계산기",
+    "점심 메뉴 추첨·이름 추첨·사다리타기"
+  ],
+  "publisher": { "@type": "Organization", "name": "생활 도구함" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 최저임금은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 1월 1일부터 12월 31일까지 적용되는 최저임금은 시급 10,320원입니다. 하루 8시간 기준 일급 82,560원, 주 40시간 근무에 유급 주휴 8시간을 더한 월 209시간 기준 월 환산액은 2,156,880원입니다. 업종 구분 없이 모든 사업장에 똑같이 적용됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "실수령액은 왜 회사마다 다른가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세전 월급이 같아도 비과세 수당(식대 등)의 금액, 부양가족 수, 자녀 수, 상여금 지급 시기, 회사가 신고한 보수월액에 따라 4대보험료와 소득세가 달라집니다. 이 계산기는 비과세 수당과 부양가족·자녀 수를 입력받아 근로소득세를 간이 계산하므로, 실제 급여명세서와 수만 원 차이가 날 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 4대보험 근로자 부담 요율은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "국민연금은 총 9.5% 중 근로자 4.75%, 건강보험은 총 7.19% 중 3.595%, 장기요양보험은 건강보험료의 약 13.14%(급여 대비 0.9448%)의 절반, 고용보험 실업급여분은 총 1.8% 중 0.9%입니다. 산재보험은 사업주가 전액 부담합니다. 국민연금 기준소득월액은 2026년 7월부터 41만~659만 원이 적용됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "주휴수당은 언제 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "근로계약상 1주 소정근로시간이 15시간 이상이고, 그 주의 소정근로일을 개근하면 받습니다. 금액은 1일 소정근로시간에 시급을 곱한 값이며, 주 40시간 근무자는 8시간분입니다. 일반식으로는 1주 소정근로시간을 40으로 나눈 값에 8시간을 곱해 주휴시간을 구합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "100g당 단가(단위 가격)는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "가격을 용량으로 나눈 뒤 100을 곱합니다. 예를 들어 1,000g에 12,900원이면 12,900 ÷ 1,000 × 100 = 1,290원이 100g당 단가입니다. 같은 단위끼리 비교해야 정확하며, 개수 단위는 1개당 가격으로 비교합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "글자수와 바이트는 어떻게 다른가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "글자수는 사람이 세는 문자 개수이고, 바이트는 컴퓨터가 저장하는 크기입니다. UTF-8에서는 한글이 3바이트, 영문·숫자·공백이 1바이트이고, EUC-KR에서는 한글이 2바이트입니다. 학교·관공서 시스템은 EUC-KR 기준인 경우가 많고, 자소서·블로그는 글자수 기준인 경우가 많습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "만 나이는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2023년 6월 28일부터 행정·민사상 나이는 만 나이로 통일되었습니다. 태어난 날을 0세로 보고 생일이 지날 때마다 한 살을 더합니다. 이 계산기는 생일이 지났는지 여부와 남은 개월·일수까지 함께 보여줍니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "D-Day는 오늘을 포함하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "보통 D-Day는 기준일을 0일로 보고 오늘을 제외하고 셉니다. 이 계산기는 오늘을 제외한 남은 일수(D-숫자)와 오늘을 포함한 일수, 지난 일수(D+숫자)를 함께 보여주므로 어느 기준이든 확인할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "뽑기·사다리 결과가 저장되거나 전송되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 메뉴 목록, 참가자 이름, 사다리 결과는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다. 사이트를 새로 고치면 입력값이 사라지고, 라이트·다크 모드 설정만 브라우저에 저장됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "이 사이트는 무료인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네, 회원가입이나 앱 설치 없이 모든 도구를 무료로 쓸 수 있습니다. 사이트 운영을 위해 핫딜레이더·내집마련 계산기·텔레그램 채널로 가는 링크가 일부 포함되어 있습니다." }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css?v=20261203a">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- 크로스 프로모션 -->
+<div class="promo-bar">
+  <div class="promo-inner">
+    <a class="promo-link" href="https://dkar5152-spec.github.io/hotdeal-radar/" target="_blank" rel="noopener">
+      <span aria-hidden="true">🔥</span> 실시간 핫딜레이더
+    </a>
+    <span class="promo-sep" aria-hidden="true">·</span>
+    <a class="promo-link" href="https://dkar5152-spec.github.io/money-calc/" target="_blank" rel="noopener">
+      <span aria-hidden="true">🏠</span> 내집마련 계산기
+    </a>
+    <span class="promo-sep" aria-hidden="true">·</span>
+    <a class="promo-link" href="https://t.me/hotdeal_2026kr" target="_blank" rel="noopener">
+      <span aria-hidden="true">📣</span> 텔레그램 알림
+    </a>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><path d="M14 17.5h7M17.5 14v7"></path></svg>
+      </span>
+      <span class="brand-text">
+        <strong>생활 도구함</strong>
+        <small>매일 쓰는 계산기 5종</small>
+      </span>
+    </a>
+
+    <nav class="topnav" aria-label="주요 섹션">
+      <a href="#pay" data-tab-link="pay">실수령액</a>
+      <a href="#unit" data-tab-link="unit">단가 비교</a>
+      <a href="#text" data-tab-link="text">글자수</a>
+      <a href="#date" data-tab-link="date">날짜</a>
+      <a href="#random" data-tab-link="random">뽑기</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="topbar-right">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="라이트/다크 모드 전환" title="라이트/다크 모드">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">2026년 기준 · 무료 · 회원가입 없이 바로</p>
+    <h1>필요할 때 바로 꺼내 쓰는 <span class="hl">생활 계산기 5종</span></h1>
+    <p class="hero-sub">
+      월급 실수령액부터 장바구니 단가 비교, 자소서 글자수, 만 나이, 점심 메뉴 뽑기까지 —
+      한 페이지에서 <strong>입력하면 바로</strong> 답이 나옵니다.
+    </p>
+    <ul class="hero-chips">
+      <li>💰 실수령액·주휴수당</li>
+      <li>🛒 단가·할인율</li>
+      <li>📝 글자수·바이트</li>
+      <li>📅 만 나이·D-Day</li>
+      <li>🎲 메뉴·사다리</li>
+    </ul>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="도구 선택">
+    <button id="tab-pay" class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-pay" data-tab="pay" type="button" aria-label="월급 실수령액·시급 계산기">
+      <span class="tab-num">1</span> 월급
+    </button>
+    <button id="tab-unit" class="tab" role="tab" aria-selected="false" aria-controls="panel-unit" data-tab="unit" type="button" aria-label="단가 비교·할인 계산기">
+      <span class="tab-num">2</span> 단가
+    </button>
+    <button id="tab-text" class="tab" role="tab" aria-selected="false" aria-controls="panel-text" data-tab="text" type="button" aria-label="글자수·바이트 세기">
+      <span class="tab-num">3</span> 글자수
+    </button>
+    <button id="tab-date" class="tab" role="tab" aria-selected="false" aria-controls="panel-date" data-tab="date" type="button" aria-label="만 나이·D-Day 계산기">
+      <span class="tab-num">4</span> 날짜
+    </button>
+    <button id="tab-random" class="tab" role="tab" aria-selected="false" aria-controls="panel-random" data-tab="random" type="button" aria-label="메뉴·이름·사다리 뽑기">
+      <span class="tab-num">5</span> 뽑기
+    </button>
+  </div>
+
+  <!-- ========================= 탭 1 · 월급 ========================= -->
+  <div id="panel-pay" class="panel" role="tabpanel" aria-labelledby="tab-pay" tabindex="0">
+
+    <section class="calculator" id="pay-calc" aria-labelledby="payTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="payTitle">연봉·월급 실수령액 계산기 <span class="badge">2026년 요율</span></h2>
+          <p class="calc-sub">세전 연봉을 넣으면 4대보험·소득세를 빼고 통장에 들어오는 금액을 계산합니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="pay">초기화</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="payForm" autocomplete="off">
+          <div class="field">
+            <label for="paySalary">세전 연봉</label>
+            <div class="num-unit wide">
+              <input type="number" id="paySalary" min="0" max="100000" step="100" value="3600" inputmode="numeric">
+              <span>만원</span>
+            </div>
+            <p class="help">월급으로 알고 있다면 <strong>월급 × 12</strong>를 넣으세요. (예: 월 300만 → 3,600만)</p>
+          </div>
+
+          <div class="field">
+            <label for="payNonTax">비과세 수당 <span class="label-sub">(월)</span></label>
+            <div class="num-unit wide">
+              <input type="number" id="payNonTax" min="0" max="500" step="10" value="20" inputmode="numeric">
+              <span>만원</span>
+            </div>
+            <p class="help">식대·자가운전보조금 등. 식대는 월 20만 원까지 비과세가 일반적입니다. 4대보험료는 비과세 수당도 부과 대상이라 세전 월급 전체로 계산합니다.</p>
+          </div>
+
+          <div class="field two-col">
+            <div>
+              <label for="payFamily">부양가족 수 <span class="label-sub">(본인 포함)</span></label>
+              <select id="payFamily">
+                <option value="1" selected>1명 (본인만)</option>
+                <option value="2">2명</option>
+                <option value="3">3명</option>
+                <option value="4">4명</option>
+                <option value="5">5명</option>
+                <option value="6">6명 이상</option>
+              </select>
+            </div>
+            <div>
+              <label for="payChild">자녀 수 <span class="label-sub">(세액공제)</span></label>
+              <select id="payChild">
+                <option value="0" selected>0명</option>
+                <option value="1">1명</option>
+                <option value="2">2명</option>
+                <option value="3">3명 이상</option>
+              </select>
+            </div>
+          </div>
+
+          <details class="advanced">
+            <summary>계산에 쓰는 2026년 기준 보기</summary>
+            <ul class="mini-rows tight">
+              <li><span>국민연금 (근로자)</span><b>4.75%</b></li>
+              <li><span>건강보험 (근로자)</span><b>3.595%</b></li>
+              <li><span>장기요양 (건보료의)</span><b>13.14%</b></li>
+              <li><span>고용보험 실업급여</span><b>0.9%</b></li>
+              <li><span>국민연금 기준소득월액</span><b>41만~659만 원</b></li>
+            </ul>
+          </details>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">월 실수령액</span>
+            <strong id="payNet">–</strong>
+            <small id="payNetSub">–</small>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span>세전 월급</span>
+              <b id="payGross">–</b>
+            </div>
+            <div class="stat">
+              <span>월 공제 합계</span>
+              <b id="payDeduct">–</b>
+            </div>
+            <div class="stat">
+              <span>연 실수령액</span>
+              <b id="payNetYear">–</b>
+            </div>
+            <div class="stat">
+              <span>공제율</span>
+              <b id="payDeductRate">–</b>
+            </div>
+          </div>
+
+          <div class="table-block">
+            <h3>월 공제 내역</h3>
+            <table class="money-table">
+              <caption class="sr-only">2026년 기준 4대보험과 소득세 월 공제 내역</caption>
+              <tbody>
+                <tr><th>국민연금</th><td id="dPension">–</td></tr>
+                <tr><th>건강보험</th><td id="dHealth">–</td></tr>
+                <tr><th>장기요양보험</th><td id="dCare">–</td></tr>
+                <tr><th>고용보험</th><td id="dEmploy">–</td></tr>
+                <tr class="sub"><th>4대보험 소계</th><td id="dInsSum">–</td></tr>
+                <tr><th>소득세</th><td id="dIncomeTax">–</td></tr>
+                <tr><th>지방소득세</th><td id="dLocalTax">–</td></tr>
+                <tr class="total"><th>공제 합계</th><td id="dTotal">–</td></tr>
+              </tbody>
+            </table>
+            <p class="tiny">소득세는 근로소득공제·기본공제·보험료공제·근로소득세액공제·표준세액공제를 반영한 <strong>연간 기준 간이 계산</strong>을 12로 나눈 값입니다. 실제 원천징수는 간이세액표에 따라 달라집니다.</p>
+          </div>
+
+          <div class="sub-card">
+            <div>
+              <span class="sum-label">회사가 내는 금액까지</span>
+              <strong id="payEmployer">–</strong>
+              <small>사업주 부담 4대보험 포함 · 산재보험 별도</small>
+            </div>
+          </div>
+
+          <button class="copy-btn" type="button" data-copy="pay">결과 요약 복사</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="calculator" id="hour-calc" aria-labelledby="hourTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="hourTitle">시급 · 주휴수당 계산기 <span class="badge">최저시급 10,320원</span></h2>
+          <p class="calc-sub">알바·단기 근무의 주휴수당과 월 환산 급여를 확인합니다. 2026년 최저임금과 비교해 드립니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="hour">초기화</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="hourForm" autocomplete="off">
+          <div class="field">
+            <label for="hourWage">시급</label>
+            <div class="num-unit wide">
+              <input type="number" id="hourWage" min="0" max="1000000" step="10" value="10320" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="quick-btns" role="group" aria-label="시급 빠른 선택">
+              <button type="button" data-wage="10320">2026 최저시급</button>
+              <button type="button" data-wage="12000">12,000원</button>
+              <button type="button" data-wage="15000">15,000원</button>
+            </div>
+          </div>
+
+          <div class="field two-col">
+            <div>
+              <label for="hourWeek">주 소정근로시간</label>
+              <div class="num-unit"><input type="number" id="hourWeek" min="0" max="68" step="1" value="40" inputmode="numeric"><span>시간</span></div>
+            </div>
+            <div>
+              <label for="hourDays">주 근무일수</label>
+              <div class="num-unit"><input type="number" id="hourDays" min="1" max="7" step="1" value="5" inputmode="numeric"><span>일</span></div>
+            </div>
+          </div>
+
+          <p class="help">주 소정근로시간은 쉬는 시간을 뺀 <strong>실제 일하기로 정한 시간</strong>입니다. 주 15시간 이상이고 소정근로일을 개근해야 주휴수당이 발생합니다.</p>
+          <p class="warn-line" id="hourWarn" hidden></p>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">주휴수당 (1주)</span>
+            <strong id="hwHoliday">–</strong>
+            <small id="hwHolidaySub">–</small>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat"><span>주급 (근로분)</span><b id="hwWeek">–</b></div>
+            <div class="stat"><span>주 총액</span><b id="hwWeekTotal">–</b></div>
+            <div class="stat"><span>월 환산 시간</span><b id="hwMonthHours">–</b></div>
+            <div class="stat"><span>월 급여 (세전)</span><b id="hwMonth">–</b></div>
+          </div>
+
+          <ul class="mini-rows">
+            <li><span>주휴 시간</span><b id="hwHolidayHours">–</b></li>
+            <li><span>일급 (근무일 기준)</span><b id="hwDay">–</b></li>
+            <li><span>연봉 환산</span><b id="hwYear">–</b></li>
+            <li><span>2026 최저임금 대비</span><b id="hwVsMin">–</b></li>
+          </ul>
+          <p class="note" id="hwNote"></p>
+          <button class="copy-btn" type="button" data-copy="hour">결과 요약 복사</button>
+        </aside>
+      </div>
+    </section>
+
+    <div class="cross-card">
+      <div>
+        <h3>🛒 장 볼 때 단가부터 비교하세요</h3>
+        <p>같은 1,000g이라도 100g당 가격은 두 배 차이 날 수 있습니다. 2번 탭에서 바로 비교해 보세요.</p>
+      </div>
+      <div class="cross-actions">
+        <button class="btn btn-primary" type="button" data-goto="unit">단가 비교 열기</button>
+        <a class="btn btn-ghost" href="https://dkar5152-spec.github.io/hotdeal-radar/" target="_blank" rel="noopener">오늘의 핫딜 보기</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= 탭 2 · 단가 ========================= -->
+  <div id="panel-unit" class="panel" role="tabpanel" aria-labelledby="tab-unit" tabindex="0" hidden>
+
+    <section class="calculator" id="unit-calc" aria-labelledby="unitTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="unitTitle">가성비 단가 비교기 <span class="badge">100g · 100ml · 1개</span></h2>
+          <p class="calc-sub">용량이 다른 상품을 같은 기준으로 바꿔 가장 싼 것을 찾아드립니다. 마트·쿠팡·편의점 비교에 쓰세요.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="unit">초기화</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="unitForm" autocomplete="off">
+          <div class="unit-rows" id="unitRows"><!-- JS --></div>
+          <button class="add-row-btn" type="button" id="unitAdd">+ 비교 상품 추가 (최대 4개)</button>
+          <p class="help">같은 단위(g끼리, ml끼리, 개끼리)로 비교할 때 가장 정확합니다. 단위가 섞이면 100 기준 단가만 참고하세요.</p>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">가장 저렴한 상품</span>
+            <strong id="unitBest">–</strong>
+            <small id="unitBestSub">–</small>
+          </div>
+
+          <ol class="rank-list" id="unitRank"></ol>
+          <p class="note" id="unitNote">상품을 2개 이상 입력하면 순위가 나옵니다.</p>
+          <button class="copy-btn" type="button" data-copy="unit">비교 결과 복사</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="calculator" id="disc-calc" aria-labelledby="discTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="discTitle">할인율 · 판매가 계산기</h2>
+          <p class="calc-sub">“30% 할인하면 얼마지?” “이거 몇 % 할인이지?” 둘 다 바로 계산합니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="disc">초기화</button>
+      </div>
+
+      <div class="seg" role="group" aria-label="계산 방향">
+        <button type="button" class="seg-btn is-active" data-disc-mode="rate">할인율 → 판매가</button>
+        <button type="button" class="seg-btn" data-disc-mode="price">판매가 → 할인율</button>
+      </div>
+
+      <div class="calc-grid narrow">
+        <form class="inputs" id="discForm" autocomplete="off">
+          <div class="field">
+            <label for="discList">정가</label>
+            <div class="num-unit wide">
+              <input type="number" id="discList" min="0" max="100000000" step="100" value="29900" inputmode="numeric">
+              <span>원</span>
+            </div>
+          </div>
+
+          <div class="field" id="discRateField">
+            <label for="discRate">할인율</label>
+            <div class="num-unit wide">
+              <input type="number" id="discRate" min="0" max="100" step="1" value="30" inputmode="numeric">
+              <span>%</span>
+            </div>
+            <div class="quick-btns" role="group" aria-label="할인율 빠른 선택">
+              <button type="button" data-rate="10">10%</button>
+              <button type="button" data-rate="20">20%</button>
+              <button type="button" data-rate="30">30%</button>
+              <button type="button" data-rate="50">50%</button>
+            </div>
+          </div>
+
+          <div class="field" id="discSaleField" hidden>
+            <label for="discSale">판매가</label>
+            <div class="num-unit wide">
+              <input type="number" id="discSale" min="0" max="100000000" step="100" value="20930" inputmode="numeric">
+              <span>원</span>
+            </div>
+          </div>
+
+          <div class="field" id="discExtraField">
+            <label for="discExtra">추가 할인 <span class="label-sub">(쿠폰·카드, 선택)</span></label>
+            <div class="num-unit wide">
+              <input type="number" id="discExtra" min="0" max="100" step="1" value="0" inputmode="numeric">
+              <span>%</span>
+            </div>
+          </div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">최종 결제 금액</span>
+            <strong id="discFinal">–</strong>
+            <small id="discFinalSub">–</small>
+          </div>
+          <ul class="mini-rows">
+            <li><span>총 할인액</span><b id="discSave">–</b></li>
+            <li><span>실제 할인율</span><b id="discEffective">–</b></li>
+            <li><span>정가</span><b id="discListOut">–</b></li>
+            <li><span>1만 원당</span><b id="discPer10k">–</b></li>
+          </ul>
+          <p class="note" id="discNote"></p>
+          <button class="copy-btn" type="button" data-copy="disc">결과 요약 복사</button>
+        </aside>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================= 탭 3 · 글자수 ========================= -->
+  <div id="panel-text" class="panel" role="tabpanel" aria-labelledby="tab-text" tabindex="0" hidden>
+
+    <section class="calculator" id="text-calc" aria-labelledby="textTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="textTitle">글자수 · 바이트 세기</h2>
+          <p class="calc-sub">자소서·블로그·당근마켓·문자까지. 붙여넣으면 공백 포함/제외와 바이트를 동시에 셉니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="text">지우기</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="textForm" autocomplete="off">
+          <div class="field">
+            <label for="textArea">내용 붙여넣기</label>
+            <textarea id="textArea" rows="12" placeholder="여기에 글을 입력하거나 붙여넣으세요. 입력하는 즉시 아래 숫자가 바뀝니다." spellcheck="false"></textarea>
+          </div>
+
+          <div class="field two-col">
+            <div>
+              <label for="tcLimit">글자수 제한</label>
+              <select id="tcLimit">
+                <option value="0" selected>제한 없음</option>
+                <option value="500">500자 (당근·문자)</option>
+                <option value="1000">1,000자 (자소서 문항)</option>
+                <option value="1500">1,500자</option>
+                <option value="2000">2,000자 (블로그·에세이)</option>
+                <option value="5000">5,000자</option>
+                <option value="10000">10,000자</option>
+              </select>
+            </div>
+            <div>
+              <label for="tcMode">제한 기준</label>
+              <select id="tcMode">
+                <option value="with" selected>공백 포함 글자수</option>
+                <option value="without">공백 제외 글자수</option>
+                <option value="byte">UTF-8 바이트</option>
+              </select>
+            </div>
+          </div>
+          <div class="progress-wrap" id="tcProgressWrap" hidden>
+            <div class="progress"><i id="tcBar"></i></div>
+            <p class="progress-text" id="tcProgressText"></p>
+          </div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="stat-grid big">
+            <div class="stat"><span>공백 포함</span><b id="tcAll">0</b><small>자</small></div>
+            <div class="stat"><span>공백 제외</span><b id="tcNoSpace">0</b><small>자</small></div>
+            <div class="stat"><span>UTF-8</span><b id="tcUtf8">0</b><small>byte</small></div>
+            <div class="stat"><span>EUC-KR</span><b id="tcEuc">0</b><small>byte</small></div>
+          </div>
+          <ul class="mini-rows">
+            <li><span>단어 수</span><b id="tcWords">0</b></li>
+            <li><span>줄 수</span><b id="tcLines">0</b></li>
+            <li><span>한글 글자 수</span><b id="tcHangul">0</b></li>
+            <li><span>엔터(줄바꿈) 수</span><b id="tcBreaks">0</b></li>
+          </ul>
+          <div class="btn-row">
+            <button class="copy-btn" type="button" data-copy="text">본문 복사</button>
+            <button class="copy-btn ghost" type="button" data-copy="text-stats">통계 복사</button>
+          </div>
+          <p class="note">UTF-8은 한글 3바이트·영문 1바이트, EUC-KR은 한글 2바이트로 계산합니다. 이모지는 UTF-8에서 4바이트입니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="cross-card">
+      <div>
+        <h3>📝 블로그·자소서 글자수, 어디까지 써야 할까</h3>
+        <p>네이버 블로그는 2,000자 이상, 자소서 문항은 공백 포함 1,000자 내외가 일반적입니다. 제한을 고르면 진행률로 확인할 수 있습니다.</p>
+      </div>
+      <div class="cross-actions">
+        <a class="btn btn-primary" href="https://dkar5152-spec.github.io/money-calc/" target="_blank" rel="noopener">지원금 계산기</a>
+        <a class="btn btn-ghost" href="https://t.me/hotdeal_2026kr" target="_blank" rel="noopener">텔레그램 알림</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= 탭 4 · 날짜 ========================= -->
+  <div id="panel-date" class="panel" role="tabpanel" aria-labelledby="tab-date" tabindex="0" hidden>
+
+    <section class="calculator" id="age-calc" aria-labelledby="ageTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="ageTitle">만 나이 계산기</h2>
+          <p class="calc-sub">생년월일만 넣으면 만 나이·연 나이·다음 생일까지 한 번에 나옵니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="age">오늘로</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="ageForm" autocomplete="off">
+          <div class="field">
+            <label for="ageBirth">생년월일</label>
+            <input type="date" id="ageBirth" value="1996-07-12" min="1900-01-01" max="2100-12-31">
+            <p class="help">주민등록상 생년월일을 넣으세요. 음력 생일이면 양력으로 환산한 날짜를 넣습니다.</p>
+          </div>
+          <div class="field">
+            <label for="ageRef">기준일</label>
+            <input type="date" id="ageRef" min="1900-01-01" max="2100-12-31">
+            <p class="help">비워 두면 오늘 기준입니다. 특정 날짜(입사일·시험일) 기준 나이도 계산됩니다.</p>
+          </div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">만 나이</span>
+            <strong id="ageMain">–</strong>
+            <small id="ageMainSub">–</small>
+          </div>
+          <div class="stat-grid">
+            <div class="stat"><span>연 나이</span><b id="ageYearAge">–</b></div>
+            <div class="stat"><span>세는 나이</span><b id="ageKorean">–</b></div>
+            <div class="stat"><span>태어난 요일</span><b id="ageWeekday">–</b></div>
+            <div class="stat"><span>살아온 날</span><b id="ageDays">–</b></div>
+          </div>
+          <ul class="mini-rows">
+            <li><span>다음 생일</span><b id="ageNextBirth">–</b></li>
+            <li><span>생일까지</span><b id="ageNextDday">–</b></li>
+            <li><span>올해 생일</span><b id="ageThisBirth">–</b></li>
+            <li><span>만 나이 기준</span><b>생일이 지나야 +1살</b></li>
+          </ul>
+          <button class="copy-btn" type="button" data-copy="age">결과 요약 복사</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="calculator" id="dday-calc" aria-labelledby="ddayTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="ddayTitle">D-Day 계산기</h2>
+          <p class="calc-sub">시험일·결혼식·여행·계약 만기까지 며칠 남았는지, 며칠 지났는지 계산합니다.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="dday">초기화</button>
+      </div>
+
+      <div class="calc-grid narrow">
+        <form class="inputs" id="ddayForm" autocomplete="off">
+          <div class="field">
+            <label for="ddayLabel">이름 <span class="label-sub">(선택)</span></label>
+            <input type="text" id="ddayLabel" maxlength="30" placeholder="예: 기말고사, 제주도 여행">
+          </div>
+          <div class="field">
+            <label for="ddayDate">목표일</label>
+            <input type="date" id="ddayDate">
+          </div>
+          <div class="field">
+            <label for="ddayRef">기준일</label>
+            <input type="date" id="ddayRef">
+            <p class="help">비워 두면 오늘 기준입니다.</p>
+          </div>
+          <div class="quick-btns" role="group" aria-label="빠른 목표일">
+            <button type="button" data-dday="7">1주 뒤</button>
+            <button type="button" data-dday="30">30일 뒤</button>
+            <button type="button" data-dday="100">100일 뒤</button>
+            <button type="button" data-dday="0">오늘</button>
+          </div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label" id="ddayName">D-Day</span>
+            <strong id="ddayMain">–</strong>
+            <small id="ddayWeekday">–</small>
+          </div>
+          <ul class="mini-rows">
+            <li><span>오늘 포함</span><b id="ddayInclToday">–</b></li>
+            <li><span>두 날짜 차이</span><b id="ddayDiff">–</b></li>
+            <li><span>지난 날 (경과)</span><b id="ddayPassed">–</b></li>
+            <li><span>남은 주</span><b id="ddayWeeks">–</b></li>
+          </ul>
+          <p class="note" id="ddayNote">목표일을 고르면 바로 계산됩니다.</p>
+          <button class="copy-btn" type="button" data-copy="dday">결과 요약 복사</button>
+        </aside>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================= 탭 5 · 뽑기 ========================= -->
+  <div id="panel-random" class="panel" role="tabpanel" aria-labelledby="tab-random" tabindex="0" hidden>
+
+    <section class="calculator" id="menu-calc" aria-labelledby="menuTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="menuTitle">점심 메뉴 추첨기</h2>
+          <p class="calc-sub">“오늘 뭐 먹지” 고민 끝. 목록에 원하는 메뉴를 넣고 돌리세요.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="menu">기본 목록으로</button>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="menuForm" autocomplete="off">
+          <div class="field">
+            <label for="menuInput">메뉴 추가</label>
+            <div class="inline-add">
+              <input type="text" id="menuInput" maxlength="20" placeholder="예: 순대국밥">
+              <button class="primary-btn" type="button" id="menuAdd">추가</button>
+            </div>
+            <p class="help">최대 20개까지 넣을 수 있습니다. 항목을 누르면 삭제됩니다.</p>
+          </div>
+          <div class="chips-input" id="menuChips" aria-live="polite"></div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number" id="menuResultBox">
+            <span class="big-label">오늘의 메뉴</span>
+            <strong id="menuResult">–</strong>
+            <small id="menuResultSub">버튼을 누르면 뽑습니다</small>
+          </div>
+          <button class="primary-btn wide" type="button" id="menuRoll">🎲 메뉴 뽑기</button>
+          <p class="note">한 번 뽑은 메뉴는 다시 나올 수 있습니다. 뽑기를 누를 때마다 새로 섞습니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="calculator" id="name-calc" aria-labelledby="nameTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="nameTitle">이름 · 번호 추첨기</h2>
+          <p class="calc-sub">당첨자·발표 순서·당번 정하기. 참가자를 줄바꿈이나 쉼표로 구분해 넣으세요.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="name">지우기</button>
+      </div>
+
+      <div class="calc-grid narrow">
+        <form class="inputs" id="nameForm" autocomplete="off">
+          <div class="field">
+            <label for="namePool">참가자</label>
+            <textarea id="namePool" rows="6" placeholder="김철수&#10;이영희&#10;박민수, 최지은"></textarea>
+          </div>
+          <div class="field two-col">
+            <div>
+              <label for="nameCount">뽑을 인원</label>
+              <div class="num-unit"><input type="number" id="nameCount" min="1" max="100" step="1" value="1" inputmode="numeric"><span>명</span></div>
+            </div>
+            <div>
+              <label for="nameDupe">중복 허용</label>
+              <select id="nameDupe">
+                <option value="no" selected>중복 없이</option>
+                <option value="yes">중복 허용</option>
+              </select>
+            </div>
+          </div>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <div class="big-number">
+            <span class="big-label">결과</span>
+            <strong id="nameResult" class="result-list">–</strong>
+            <small id="nameResultSub">참가자를 넣고 뽑아 보세요</small>
+          </div>
+          <button class="primary-btn wide" type="button" id="namePick">🎯 뽑기</button>
+          <p class="note">결과는 브라우저 안에서만 만들어지며 저장되지 않습니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="calculator" id="ladder-calc" aria-labelledby="ladderTitle">
+      <div class="calc-head">
+        <div>
+          <h2 id="ladderTitle">사다리타기 <span class="badge">2~6명</span></h2>
+          <p class="calc-sub">인원수와 결과 항목을 넣고 사다리를 만들면 한 줄씩 이어집니다. 당번·자리·음식 정하기에 딱.</p>
+        </div>
+        <button class="ghost-btn" type="button" data-reset="ladder">새로 만들기</button>
+      </div>
+
+      <div class="ladder-grid">
+        <form class="inputs" id="ladderForm" autocomplete="off">
+          <div class="field">
+            <label for="ladderCount">인원수</label>
+            <select id="ladderCount">
+              <option value="2">2명</option>
+              <option value="3">3명</option>
+              <option value="4" selected>4명</option>
+              <option value="5">5명</option>
+              <option value="6">6명</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ladderResults">결과 항목 <span class="label-sub">(한 줄에 하나, 인원수만큼)</span></label>
+            <textarea id="ladderResults" rows="5">커피 사기&#10;자리 정리&#10;발표하기&#10;꽝</textarea>
+          </div>
+          <button class="primary-btn wide" type="button" id="ladderBtn">사다리 만들기</button>
+          <p class="help">결과 항목 수가 인원수와 다르면 자동으로 맞춰 드립니다. 참가자 이름을 넣고 싶으면 결과 칸에 이름을 넣어도 됩니다.</p>
+        </form>
+
+        <div class="ladder-stage">
+          <div class="ladder-svg-wrap" id="ladderWrap">
+            <svg id="ladderSvg" viewBox="0 0 400 400" role="img" aria-label="사다리타기 결과 그림"></svg>
+          </div>
+          <div class="ladder-actions">
+            <button class="ghost-btn" type="button" id="ladderReveal" disabled>결과 공개</button>
+          </div>
+          <ul class="ladder-list" id="ladderList"></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================= 계산 원리 ========================= -->
+  <section class="prose" id="guide" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">계산 기준과 원리</h2>
+
+    <article>
+      <h3>1. 실수령액 = 세전 월급 − 4대보험 − 소득세 − 지방소득세</h3>
+      <p>
+        2026년 근로자 부담은 <strong>국민연금 4.75%, 건강보험 3.595%, 장기요양(건강보험료의 13.14%) , 고용보험 0.9%</strong>입니다.
+        여기에 소득세와 그 10%인 지방소득세가 빠집니다. 국민연금은 2026년부터 총 9.5%로 올랐고, 2033년까지 매년 0.5%p씩 인상됩니다.
+      </p>
+      <p>
+        소득세는 연간 기준으로 계산합니다. 총급여에서 근로소득공제(1,500만 원 초과분의 15% 등 구간별)를 빼고,
+        기본공제(1인당 150만 원)·보험료공제·표준세액공제를 적용한 뒤 기본세율을 곱하고,
+        근로소득세액공제와 자녀세액공제를 뺍니다. 이 값을 12로 나눠 월 원천징수액으로 보여줍니다.
+      </p>
+      <p class="callout">
+        <strong>주의:</strong> 실제 급여명세서의 소득세는 국세청 <strong>근로소득 간이세액표</strong>로 매기므로,
+        상여금·연말정산·회사 규정에 따라 이 계산과 수만 원 차이가 날 수 있습니다. 비과세 수당은 소득세는 면제되지만
+        4대보험료는 부과된다는 점도 기억하세요.
+      </p>
+    </article>
+
+    <article>
+      <h3>2. 주휴수당은 ‘1일 소정근로시간 × 시급’</h3>
+      <p>
+        주 15시간 이상 일하고 소정근로일을 개근하면 주휴일 하루치 임금이 붙습니다. 주 40시간 근무자는 8시간분이고,
+        단시간 근로자는 <strong>(1주 소정근로시간 ÷ 40) × 8시간</strong>으로 비례 계산합니다. 시급 10,320원, 주 40시간이면
+        주휴 8시간 × 10,320원 = 82,560원이 주휴수당입니다.
+      </p>
+      <p>
+        월 급여는 (주 소정근로시간 + 주휴시간) × 4.345주 × 시급으로 계산합니다. 주 40시간이면 48 × 4.345 ≈ 209시간이 되어
+        <strong>2,156,880원</strong>이 2026년 최저임금 월 환산액과 일치합니다.
+      </p>
+    </article>
+
+    <article>
+      <h3>3. 단가는 ‘가격 ÷ 용량 × 100’</h3>
+      <p>
+        2,000g에 19,800원인 쌀과 1,000g에 12,900원인 쌀을 그냥 비교하면 큰 봉지가 비싸 보입니다.
+        100g당으로 바꾸면 각각 990원, 1,290원이라 <strong>큰 봉지가 100g당 300원 더 쌉니다</strong>.
+        개수 단위(휴지·계란·물티슈)는 1개당 가격으로 비교하세요.
+      </p>
+      <p>
+        할인은 <strong>정가 × (1 − 할인율)</strong>로 계산하고, 쿠폰이 겹치면 남은 금액에 다시 할인율을 곱합니다.
+        30% + 10%는 40%가 아니라 37%입니다. 이런 착시를 막는 것이 이 계산기의 목적입니다.
+      </p>
+    </article>
+
+    <article>
+      <h3>4. 글자수와 바이트는 다릅니다</h3>
+      <p>
+        공백 포함 글자수는 스페이스와 줄바꿈을 모두 세고, 공백 제외는 빼고 셉니다.
+        UTF-8에서 한글은 3바이트, 영문·숫자·공백은 1바이트라 “한글 500자”는 약 1,500바이트가 됩니다.
+        관공서·학교 시스템이 EUC-KR(한글 2바이트) 기준인 경우도 많으니, 제출처 기준을 먼저 확인하세요.
+      </p>
+      <p>
+        네이버 블로그는 2,000자 이상, 자소서는 문항별 1,000자 내외, 당근마켓은 500자 안팎이 기준으로 쓰입니다.
+        제한을 고르면 진행률 막대로 초과 여부를 바로 볼 수 있습니다.
+      </p>
+    </article>
+
+    <article>
+      <h3>5. 만 나이와 D-Day, 하루의 경계</h3>
+      <p>
+        2023년 6월 28일부터 모든 행정·민사상 나이는 만 나이입니다. 태어난 날 0세, 생일마다 +1살입니다.
+        이 계산기는 생일이 지났는지에 따라 <strong>만 나이와 다음 생일까지 남은 개월·일수</strong>를 함께 보여줍니다.
+      </p>
+      <p>
+        D-Day는 보통 오늘을 0일로 두고 세므로, 오늘에서 목표일까지의 일수를 그대로 쓰면 “오늘 포함”이 됩니다.
+        시험일·계약 만기처럼 하루가 중요한 일정은 두 기준을 함께 확인하세요. 시간대(자정)는 한국 시간 기준입니다.
+      </p>
+    </article>
+  </section>
+
+  <!-- ========================= FAQ ========================= -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">자주 묻는 질문</h2>
+
+    <details>
+      <summary>2026년 최저임금은 얼마인가요?</summary>
+      <p>2026년 1월 1일부터 12월 31일까지 적용되는 최저임금은 시급 10,320원입니다. 하루 8시간 기준 일급 82,560원, 주 40시간 근무에 유급 주휴 8시간을 더한 월 209시간 기준 월 환산액은 2,156,880원입니다. 업종 구분 없이 모든 사업장에 똑같이 적용됩니다.</p>
+    </details>
+
+    <details>
+      <summary>실수령액은 왜 회사마다 다른가요?</summary>
+      <p>세전 월급이 같아도 비과세 수당(식대 등)의 금액, 부양가족 수, 자녀 수, 상여금 지급 시기, 회사가 신고한 보수월액에 따라 4대보험료와 소득세가 달라집니다. 이 계산기는 비과세 수당과 부양가족·자녀 수를 입력받아 근로소득세를 간이 계산하므로, 실제 급여명세서와 수만 원 차이가 날 수 있습니다.</p>
+    </details>
+
+    <details>
+      <summary>2026년 4대보험 근로자 부담 요율은 얼마인가요?</summary>
+      <p>국민연금은 총 9.5% 중 근로자 4.75%, 건강보험은 총 7.19% 중 3.595%, 장기요양보험은 건강보험료의 약 13.14%(급여 대비 0.9448%)의 절반, 고용보험 실업급여분은 총 1.8% 중 0.9%입니다. 산재보험은 사업주가 전액 부담합니다. 국민연금 기준소득월액은 2026년 7월부터 41만~659만 원이 적용됩니다.</p>
+    </details>
+
+    <details>
+      <summary>주휴수당은 언제 받을 수 있나요?</summary>
+      <p>근로계약상 1주 소정근로시간이 15시간 이상이고, 그 주의 소정근로일을 개근하면 받습니다. 금액은 1일 소정근로시간에 시급을 곱한 값이며, 주 40시간 근무자는 8시간분입니다. 일반식으로는 1주 소정근로시간을 40으로 나눈 값에 8시간을 곱해 주휴시간을 구합니다.</p>
+    </details>
+
+    <details>
+      <summary>100g당 단가(단위 가격)는 어떻게 계산하나요?</summary>
+      <p>가격을 용량으로 나눈 뒤 100을 곱합니다. 예를 들어 1,000g에 12,900원이면 12,900 ÷ 1,000 × 100 = 1,290원이 100g당 단가입니다. 같은 단위끼리 비교해야 정확하며, 개수 단위는 1개당 가격으로 비교합니다.</p>
+    </details>
+
+    <details>
+      <summary>할인 30%에 쿠폰 10%면 40% 할인인가요?</summary>
+      <p>아니요. 10,000원 상품에 30%를 먼저 적용하면 7,000원이 되고, 여기에 10%를 더 빼면 6,300원입니다. 총 할인은 37%입니다. 할인율을 더하지 말고 남은 금액에 차례로 곱해야 정확합니다.</p>
+    </details>
+
+    <details>
+      <summary>글자수와 바이트는 어떻게 다른가요?</summary>
+      <p>글자수는 사람이 세는 문자 개수이고, 바이트는 컴퓨터가 저장하는 크기입니다. UTF-8에서는 한글이 3바이트, 영문·숫자·공백이 1바이트이고, EUC-KR에서는 한글이 2바이트입니다. 학교·관공서 시스템은 EUC-KR 기준인 경우가 많고, 자소서·블로그는 글자수 기준인 경우가 많습니다.</p>
+    </details>
+
+    <details>
+      <summary>만 나이는 어떻게 계산하나요?</summary>
+      <p>2023년 6월 28일부터 행정·민사상 나이는 만 나이로 통일되었습니다. 태어난 날을 0세로 보고 생일이 지날 때마다 한 살을 더합니다. 이 계산기는 생일이 지났는지 여부와 남은 개월·일수까지 함께 보여줍니다.</p>
+    </details>
+
+    <details>
+      <summary>D-Day는 오늘을 포함하나요?</summary>
+      <p>보통 D-Day는 기준일을 0일로 보고 오늘을 제외하고 셉니다. 이 계산기는 오늘을 제외한 남은 일수(D-숫자)와 오늘을 포함한 일수, 지난 일수(D+숫자)를 함께 보여주므로 어느 기준이든 확인할 수 있습니다.</p>
+    </details>
+
+    <details>
+      <summary>뽑기·사다리 결과가 저장되거나 전송되나요?</summary>
+      <p>아니요. 메뉴 목록, 참가자 이름, 사다리 결과는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다. 사이트를 새로 고치면 입력값이 사라지고, 라이트·다크 모드 설정만 브라우저에 저장됩니다.</p>
+    </details>
+
+    <details>
+      <summary>이 사이트는 무료인가요?</summary>
+      <p>네, 회원가입이나 앱 설치 없이 모든 도구를 무료로 쓸 수 있습니다. 사이트 운영을 위해 핫딜레이더·내집마련 계산기·텔레그램 채널로 가는 링크가 일부 포함되어 있습니다.</p>
+    </details>
+  </section>
+
+  <!-- ========================= 출처·면책 ========================= -->
+  <section class="sources" id="sources" aria-labelledby="sourcesTitle">
+    <h2 id="sourcesTitle">계산 기준 · 공식 출처</h2>
+    <p class="muted">기준일: 2026년 12월 3일. 아래 자료를 바탕으로 계산식을 만들었습니다.</p>
+
+    <div class="source-grid">
+      <div>
+        <h3>임금·노동</h3>
+        <ul>
+          <li><a href="https://www.minimumwage.go.kr" target="_blank" rel="noopener">최저임금위원회 — 2026년 최저임금 10,320원</a></li>
+          <li><a href="https://www.moel.go.kr" target="_blank" rel="noopener">고용노동부 — 주휴수당·근로기준법 안내</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>4대보험·세금</h3>
+        <ul>
+          <li><a href="https://www.4insure.or.kr" target="_blank" rel="noopener">4대사회보험 정보연계센터 — 2026년 요율</a></li>
+          <li><a href="https://www.nhis.or.kr" target="_blank" rel="noopener">국민건강보험공단 — 보험료율 7.19%</a></li>
+          <li><a href="https://www.nts.go.kr" target="_blank" rel="noopener">국세청 — 근로소득 간이세액표·소득공제</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>생활·날짜</h3>
+        <ul>
+          <li><a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터 — 민법 제159조(만 나이)</a></li>
+          <li><a href="https://www.korea.go.kr" target="_blank" rel="noopener">정부24 — 만 나이 통일 안내</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>계산하지 않은 것들</h3>
+    <ul class="muted-list">
+      <li>상여금·인센티브, 연차수당, 퇴직금, 연말정산 결과(추가 환급·추납)</li>
+      <li>회사별 비과세 항목(자가운전보조금·연구보조비 등)과 사업장 규모별 고용보험·산재보험 차이</li>
+      <li>배송비·쿠폰 적용 전 가격, 묶음 배송 조건이 단가에 미치는 영향</li>
+      <li>음력 생일·윤달, 시간대(해외 체류 시 날짜 경계)</li>
+    </ul>
+
+    <div class="disclaimer" role="note">
+      <strong>참고용 안내입니다.</strong>
+      이 사이트의 계산 결과는 공개된 제도와 요율을 바탕으로 한 <strong>추정치</strong>입니다.
+      실제 급여·세금·수당은 근로계약, 회사 규정, 개인 소득·가족 상황에 따라 달라지며,
+      본 계산 결과에 대한 법적·재무적 책임을 지지 않습니다. 급여·세무 문제는 회사 인사팀이나 세무 전문가에게 확인하세요.
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>생활 도구함</strong> · 매일 쓰는 생활 계산기 5종을 한 페이지에 모은 개인 프로젝트입니다.</p>
+    <p class="muted">모든 계산은 브라우저에서 이뤄지며 입력값을 서버로 보내지 않습니다.</p>
+    <p class="footer-links">
+      <a href="https://dkar5152-spec.github.io/hotdeal-radar/" target="_blank" rel="noopener">🔥 핫딜레이더</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://dkar5152-spec.github.io/money-calc/" target="_blank" rel="noopener">🏠 내집마련 계산기</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://t.me/hotdeal_2026kr" target="_blank" rel="noopener">📣 텔레그램</a>
+      <span aria-hidden="true">·</span>
+      <a href="#sources">출처</a>
+      <span aria-hidden="true">·</span>
+      <a href="#faq">FAQ</a>
+      <span aria-hidden="true">·</span>
+      <a href="privacy.html">개인정보처리방침</a>
+    </p>
+    <p class="muted small">© 2026 생활 도구함. 요율과 제도는 변경될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="app.js?v=20261203a" defer></script>
+</body>
+</html>
