@@ -185,6 +185,8 @@ try:
         page.click('[data-disc-mode="price"]')
         page.wait_for_timeout(120)
         check_true("disc reverse visible", page.is_visible("#discSaleField"))
+        check_true("disc rate hidden in reverse", page.is_hidden("#discRateField"))
+        check_true("disc extra still visible", page.is_visible("#discExtraField"))
         page.fill("#discSale", "20930")
         page.fill("#discExtra", "0")
         page.dispatch_event("#discSale", "input")
@@ -218,6 +220,8 @@ try:
         page.click('button[data-reset="text"]')
         page.wait_for_timeout(120)
         check("text reset", page.inner_text("#tcAll"), "0")
+        check_true("text progress hidden at no limit", page.is_hidden("#tcProgressWrap"))
+        check_true("pay warn has no stray", page.is_hidden("#hourWarn"))
 
         # ---------- 탭 4 만 나이 ----------
         page.click("#tab-date")
